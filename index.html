@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RINAT.EXE — Birthday Edition</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="orbs">
+    <div class="orb one"></div>
+    <div class="orb two"></div>
+    <div class="orb three"></div>
+  </div>
+
+  <div class="stars" id="stars"></div>
+
+  <div class="boot-screen" id="bootScreen">
+    <div class="boot-card">
+      <div class="boot-title">RINAT.EXE // Birthday Edition</div>
+      <div class="terminal">
+        <div class="line">&gt; Initializing profile...</div>
+        <div class="line">&gt; Loading achievements: MAIN DEVELOPER, DOTA PLAYER, GUITAR MODE</div>
+        <div class="line">&gt; Mount detected: Hyundai Bayon</div>
+        <div class="line">&gt; Birth year verified: 1991</div>
+        <div class="line">&gt; Status: Legendary level unlocked</div>
+      </div>
+      <div class="progress"><div class="progress-bar"></div></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="brand-dot"></span> RINAT.EXE</div>
+      <div class="nav-actions">
+        <a class="btn" href="#profile">Профиль героя</a>
+        <button class="btn btn-primary" id="partyBtn">Праздничный режим</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="reveal visible">
+          <div class="eyebrow">Legendary main developer edition</div>
+          <h1>
+            Ринат,<br />
+            <span class="gradient">с днём рождения</span>
+          </h1>
+          <p>
+            Сегодня активирован новый уровень: <strong>35</strong>. Система подтверждает высокий статус:
+            основной разработчик, уверенный покоритель каток в Dota 2, ценитель симуляторов,
+            человек с гитарой в руках и стильным Hyundai Bayon без гаража.
+          </p>
+          <div class="hero-actions">
+            <a href="#secret" class="btn btn-primary">Запустить поздравление</a>
+            <a href="#modes" class="btn">Открыть режимы Рината</a>
+          </div>
+          <div class="hero-tags">
+            <span class="tag">Main Developer</span>
+            <span class="tag">Dota 2</span>
+            <span class="tag">Simulators</span>
+            <span class="tag">Guitar Practice</span>
+            <span class="tag">Hyundai Bayon</span>
+          </div>
+        </div>
+
+        <div class="hero-card reveal" id="profile">
+		  <div class="profile-avatar-wrap">
+			<img src="images/rinat.jpg" alt="Ринат" class="profile-avatar" />
+		  </div>
+
+		  <div class="profile-top">
+			<div>
+			  <div class="profile-title">Character Card</div>
+			  <h2 class="profile-name">Ринат</h2>
+			</div>
+			<div class="profile-badge">Legendary</div>
+		  </div>
+
+          <div class="info-grid">
+            <div class="info-item">
+              <div class="info-label">Класс</div>
+              <div class="info-value">Main Developer</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">Год спавна</div>
+              <div class="info-value">1991</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">Текущий уровень</div>
+              <div class="info-value">35</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">Маунт</div>
+              <div class="info-value">Hyundai Bayon</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">Побочное умение</div>
+              <div class="info-value">Guitar Mode</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">Предпочитаемый жанр</div>
+              <div class="info-value">Dota 2 & Simulators</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>Ключевые статы героя</h2>
+          </div>
+          <p>
+            Независимая система анализа подтверждает: персонаж стабилен, продуктивен,
+            харизматичен и опасно хорош в решении сложных задач.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="panel reveal">
+            <div class="stat-row">
+              <div class="stat-top"><span>Code Power</span><span>98</span></div>
+              <div class="bar"><div class="bar-fill" data-width="98%"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-top"><span>Bug Resistance</span><span>95</span></div>
+              <div class="bar"><div class="bar-fill" data-width="95%"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-top"><span>Architecture Sense</span><span>97</span></div>
+              <div class="bar"><div class="bar-fill" data-width="97%"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-top"><span>Team Respect</span><span>99</span></div>
+              <div class="bar"><div class="bar-fill" data-width="99%"></div></div>
+            </div>
+          </div>
+
+          <div class="panel reveal">
+            <div class="stat-row">
+              <div class="stat-top"><span>Dota Reflex</span><span>87</span></div>
+              <div class="bar"><div class="bar-fill" data-width="87%"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-top"><span>Simulator Immersion</span><span>93</span></div>
+              <div class="bar"><div class="bar-fill" data-width="93%"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-top"><span>Guitar Discipline</span><span>84</span></div>
+              <div class="bar"><div class="bar-fill" data-width="84%"></div></div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-top"><span>Calm Under Pressure</span><span>96</span></div>
+              <div class="bar"><div class="bar-fill" data-width="96%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modes">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><h2>Режимы Рината</h2></div>
+          <p>
+            У каждого сильного персонажа есть несколько форм. Переключи режим и посмотри,
+            как меняется его аура.
+          </p>
+        </div>
+
+        <div class="mode-switcher reveal">
+          <div class="mode-buttons">
+            <button class="mode-btn active" data-mode="developer">Developer Mode<small>Архитектура, логика, хладнокровие</small></button>
+            <button class="mode-btn" data-mode="dota">Dota Mode<small>Фокус, тайминги, тактика</small></button>
+            <button class="mode-btn" data-mode="simulator">Simulator Mode<small>Точность, удовольствие, контроль</small></button>
+            <button class="mode-btn" data-mode="guitar">Guitar Mode<small>Ритм, прокачка, душа</small></button>
+          </div>
+
+          <div class="mode-display" id="modeDisplay">
+            <div class="mode-kicker">Current Mode</div>
+            <h3>Developer Mode</h3>
+            <p>
+              В этом режиме Ринат превращает хаос в систему, а сложные задачи — в понятные
+              и красивые решения. Легенда говорит, что баги сами начинают бояться его ещё до релиза.
+            </p>
+            <div class="mode-list">
+              <div>+ Архитектурное мышление выше эпического уровня</div>
+              <div>+ Умение держать качество на дистанции</div>
+              <div>+ Спокойный контроль даже в самые плотные дедлайны</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div><h2>Достижения</h2></div>
+          <p>Собрание редких ачивок, полученных честным трудом, игровым опытом и хорошим вкусом к жизни.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement reveal">
+            <div class="achievement-rarity">Legendary</div>
+            <div class="achievement-title">Основной разработчик</div>
+            <p>Редкая роль. Открывается у тех, на кого действительно можно положиться в серьёзных задачах.</p>
+          </div>
+          <div class="achievement reveal">
+            <div class="achievement-rarity">Epic</div>
+            <div class="achievement-title">Победитель дедлайнов</div>
+            <p>Активируется именно тогда, когда проект начинает проверять всех на прочность.</p>
+          </div>
+          <div class="achievement reveal">
+            <div class="achievement-rarity">Rare</div>
+            <div class="achievement-title">Dota Focus Mode</div>
+            <p>Позволяет сохранять концентрацию, считать тайминги и уверенно держать темп до финала.</p>
+          </div>
+          <div class="achievement reveal">
+            <div class="achievement-rarity">Epic</div>
+            <div class="achievement-title">Simulator Precision</div>
+            <p>Навык, который включает максимальное удовольствие от процесса и любовь к деталям.</p>
+          </div>
+          <div class="achievement reveal">
+            <div class="achievement-rarity">Rare</div>
+            <div class="achievement-title">Guitar Upgrade</div>
+            <p>Постепенная прокачка музыкального мастерства с отличным потенциалом на будущие уровни.</p>
+          </div>
+          <div class="achievement reveal">
+            <div class="achievement-rarity">Style Bonus</div>
+            <div class="achievement-title">Hyundai Bayon Owner</div>
+            <p>Пассивный бонус к мобильности, независимости и просто хорошему ощущению от дороги.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div><h2>Путь легенды</h2></div>
+          <p>Небольшой таймлайн без лишнего пафоса, но с правильным уважением к пути сильного человека.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1991</div>
+            <div class="timeline-title">Релиз персонажа</div>
+            <p>Система зафиксировала появление сильного и перспективного героя с высоким потенциалом.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">Следующие уровни</div>
+            <div class="timeline-title">Прокачка характера и навыков</div>
+            <p>Опыт, дисциплина и спокойная уверенность постепенно оформились в серьёзную базу.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">IT Arc</div>
+            <div class="timeline-title">Выход в ветку разработки</div>
+            <p>Именно здесь интеллект, системность и практический подход нашли своё правильное применение.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">Today</div>
+            <div class="timeline-title">Level 35 Unlocked</div>
+            <p>Новый уровень открыт. Впереди ещё больше удовольствия от жизни, интересных задач и ярких моментов.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="secret">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><h2>Секретное поздравление</h2></div>
+          <p>Это сообщение не показывается сразу. Оно открывается только для героя дня.</p>
+        </div>
+
+        <div class="secret-wrap">
+          <div class="message-side reveal">
+            <div class="locked">
+              <div class="lock-icon">★</div>
+              <h3 style="margin:0; font-size:28px;">Final Reward</h3>
+              <p style="margin:0; color: var(--muted); line-height:1.7; max-width:420px;">
+                Нажми кнопку ниже, чтобы разблокировать главное поздравление и включить мини-праздник.
+              </p>
+              <button class="btn btn-primary" id="unlockBtn">Разблокировать сообщение</button>
+            </div>
+          </div>
+
+          <div class="message-card" id="messageCard">
+            <h3>Ринат, с днём рождения!</h3>
+            <p>
+              Желаю тебе крепкого здоровья, внутреннего спокойствия, энергии и настоящего удовольствия
+              от каждого нового этапа жизни. Пусть работа приносит не только результат, но и кайф,
+              сложные задачи красиво решаются, а твой опыт и скилл только сильнее выделяют тебя как
+              человека, на которого можно опереться.
+            </p>
+            <p>
+              Пусть будет больше классных каток, интересных симуляторов, приятных поездок, прогресса в гитаре,
+              хорошего настроения и вообще всего того, что делает жизнь насыщенной и по-настоящему твоей.
+            </p>
+            <p>
+              Оставайся таким же сильным, уверенным и надёжным человеком. С новым уровнем тебя — пусть
+              он будет ярким, мощным и по-настоящему удачным.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div><h2>Праздничный лут</h2></div>
+          <p>Нажми на кнопку и система выдаст случайные бонусы на новый год жизни.</p>
+        </div>
+
+        <div class="loot-grid" id="lootGrid">
+          <div class="loot-card reveal"><strong>+10 к удаче</strong><span>Пассивно повышает шанс на хорошие события и нужные совпадения.</span></div>
+          <div class="loot-card reveal"><strong>+25 к здоровью</strong><span>Один из самых ценных баффов в любой жизненной кампании.</span></div>
+          <div class="loot-card reveal"><strong>+40 к вдохновению</strong><span>Для новых идей, проектов, музыки и всего, что цепляет по-настоящему.</span></div>
+        </div>
+
+        <div class="loot-generate reveal">
+          <button class="btn" id="moreLootBtn">Выбить ещё бонусы</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="container">
+        <div class="footer-card hero-card reveal">
+          <h2>Mission: Celebrate Rinat — Completed</h2>
+          <p>
+            Сайт успешно подтверждает: уровень повышен, легендарный статус сохранён,
+            а именинник официально получает ещё один год для мощных побед, удовольствия и ярких впечатлений.
+          </p>
+          <div class="hero-actions" style="justify-content:center; margin-bottom:0;">
+            <button class="btn btn-primary" id="repeatPartyBtn">Ещё раз поздравить</button>
+            <a class="btn" href="#top">Наверх</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-note" id="note"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
